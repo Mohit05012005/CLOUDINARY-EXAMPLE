@@ -1,0 +1,16 @@
+{
+  "name": "cloudinary",
+  "version": "1.0.0",
+  "description": "learning about how to use cloudinary",
+  "license": "ISC",
+  "author": "mohit bohra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cloudinary": "^2.9.0",
+    "dotenv": "^17.2.3"
+  }
+}
